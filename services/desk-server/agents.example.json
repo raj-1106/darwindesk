@@ -1,0 +1,3 @@
+[
+  { "agentId": "guard-01", "ensName": "guard-01.darwindesk.eth", "hederaAccountId": "0.0.1111111", "evmAddress": "0x0000000000000000000000000000000000000001", "strategyType": "LIQUIDATION_GUARD" }
+]

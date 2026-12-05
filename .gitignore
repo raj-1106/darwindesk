@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+cache/
+artifacts/
+types/
+dist/
+*.log
+# internal judging notes and raw research dumps
+judging/
+services/hedera-spike/evidence/
+*.sqlite
+*.sqlite-*
+services/desk-server/data/

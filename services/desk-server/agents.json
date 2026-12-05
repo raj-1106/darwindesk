@@ -1,0 +1,23 @@
+[
+  {
+    "agentId": "guard-01",
+    "ensName": "guard-01.darwindesk.eth",
+    "hederaAccountId": "0.0.11747368",
+    "evmAddress": "0x910b075E80E7E06B3a38De089E8C500E068F6C54",
+    "strategyType": "LIQUIDATION_GUARD"
+  },
+  {
+    "agentId": "maker-02",
+    "ensName": "maker-02.darwindesk.eth",
+    "hederaAccountId": "0.0.11747370",
+    "evmAddress": "0xeAe0c1c9d96EB79d8a13F121929608d7C2B4aeDF",
+    "strategyType": "VOLATILITY_MAKER"
+  },
+  {
+    "agentId": "scout-03",
+    "ensName": "scout-03.darwindesk.eth",
+    "hederaAccountId": "0.0.11747372",
+    "evmAddress": "0xdA7A387D5f65766dd1b2aDf227324B4eE75d592a",
+    "strategyType": "SIGNAL_SCOUT"
+  }
+]

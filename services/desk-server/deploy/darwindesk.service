@@ -1,0 +1,27 @@
+[Unit]
+Description=DarwinDesk desk-server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=darwindesk
+WorkingDirectory=/opt/darwindesk/services/desk-server
+# Non-secret config (topic, hook, pool, BUILDER_WALLETS, ...). Secrets come from SSM, see load-secrets.sh.
+EnvironmentFile=/etc/darwindesk/public.env
+# Writes /run/darwindesk/secrets.env (tmpfs, never touches disk) before each start.
+ExecStartPre=/opt/darwindesk/services/desk-server/deploy/load-secrets.sh
+EnvironmentFile=/run/darwindesk/secrets.env
+Environment=LIVE_MODE=yes
+Environment=DB_PATH=/var/lib/darwindesk/darwindesk.sqlite
+Environment=PORT=4020
+ExecStart=/usr/bin/node src/index.ts
+RuntimeDirectory=darwindesk
+StateDirectory=darwindesk
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=full
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
