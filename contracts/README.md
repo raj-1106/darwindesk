@@ -1,6 +1,6 @@
 # DarwinDesk — Contracts
 
-Hardhat 3 + viem project for `AgentGuardHook`, a Uniswap v4 hook that gates swaps to authorized agents. Contracts only; the rest of DarwinDesk (Hedera/x402, ENS, backend, web) is not built yet.
+Hardhat 3 + viem project for `AgentGuardHook`, a Uniswap v4 hook that gates swaps to authorized agents. This folder holds the contracts only. The Hedera/x402 seller, HCS ledger, ENS adapter and backend are in `services/` and `packages/`; see the [root README](../README.md).
 
 ## What's done
 
@@ -107,4 +107,5 @@ npm i --no-save --force @nomicfoundation/edr-win32-x64-msvc@0.26.0 @nomicfoundat
 
 - Fuzz and invariant tests for I2 and I3
 - Etherscan source verification
-- Hedera/x402, ENS, backend and web app
+
+Hedera/x402, ENS and the backend live outside this folder; their status is in the [root README](../README.md).
