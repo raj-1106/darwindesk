@@ -10,7 +10,8 @@ WorkingDirectory=/opt/darwindesk/services/desk-server
 EnvironmentFile=/etc/darwindesk/public.env
 # Writes /run/darwindesk/secrets.env (tmpfs, never touches disk) before each start.
 ExecStartPre=/opt/darwindesk/services/desk-server/deploy/load-secrets.sh
-EnvironmentFile=/run/darwindesk/secrets.env
+# "-" = optional at load time: systemd reads this before ExecStartPre has created it.
+EnvironmentFile=-/run/darwindesk/secrets.env
 Environment=LIVE_MODE=yes
 Environment=DB_PATH=/var/lib/darwindesk/darwindesk.sqlite
 Environment=PORT=4020

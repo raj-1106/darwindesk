@@ -21,6 +21,9 @@ export default defineConfig({
       production: { version: "0.8.26", settings: solcSettings },
     },
   },
+  verify: {
+    etherscan: { apiKey: configVariable("ETHERSCAN_API_KEY") },
+  },
   networks: {
     hardhatMainnet: { type: "edr-simulated", chainType: "l1", allowUnlimitedContractSize: true },
     sepolia: {
